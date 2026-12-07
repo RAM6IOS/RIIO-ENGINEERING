@@ -1,0 +1,6 @@
+{
+  "name": "RIIO ENGINEERING — Bureau d'Études Techniques",
+  "description": "RIIO ENGINEERING est un bureau d'études techniques (BET) basé à Bordj El Bahri, Alger, spécialisé en bâtiment, génie civil, structures et conception BIM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

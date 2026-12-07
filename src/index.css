@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Semantic Colors from Stitch Design System */
+  --color-brand-red: #E10600;
+  --color-deep-red: #B90000;
+  --color-charcoal: #171717;
+  --color-dark-graphite: #252525;
+  --color-light-gray: #F4F4F4;
+  --color-muted-gray: #777777;
+
+  --color-primary: #B90000;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #E10600;
+  --color-on-primary-container: #FFFFFF;
+
+  --color-secondary: #171717;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #252525;
+  --color-on-secondary-container: #FFFFFF;
+
+  --color-tertiary: #474746;
+  --color-on-tertiary: #FFFFFF;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-success: #1B6E3A;
+  --color-on-success: #FFFFFF;
+
+  --color-background: #FFFFFF;
+  --color-on-background: #171717;
+  --color-surface: #FFFFFF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F4F4F4;
+  --color-surface-container: #EAEAEA;
+  --color-surface-container-high: #DFDFDF;
+  --color-on-surface: #171717;
+  --color-on-surface-variant: #525252;
+
+  --color-outline: #777777;
+  --color-outline-variant: #E0E0E0;
+
+  --color-inverse-surface: #171717;
+  --color-inverse-on-surface: #FFFFFF;
+  --color-inverse-primary: #E10600;
+
+  /* Typography */
+  --font-display: "Manrope", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-headline: "Manrope", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-body: "DM Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-label: "DM Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", "IBM Plex Sans Arabic", ui-monospace, monospace;
+
+  /* Radii */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --ease-state-change: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+[dir='rtl'] {
+  --font-display: "IBM Plex Sans Arabic", "Manrope", system-ui, sans-serif;
+  --font-headline: "IBM Plex Sans Arabic", "Manrope", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans Arabic", "DM Sans", system-ui, sans-serif;
+  --font-label: "IBM Plex Sans Arabic", "DM Sans", system-ui, sans-serif;
+}
+
+[dir='rtl'] .text-display-xl,
+[dir='rtl'] .text-display-lg,
+[dir='rtl'] .text-headline-lg,
+[dir='rtl'] .text-headline-md,
+[dir='rtl'] .text-headline-sm,
+[dir='rtl'] .text-label-lg,
+[dir='rtl'] .text-label-md,
+[dir='rtl'] .text-mono-sm,
+[dir='rtl'] .tracking-widest,
+[dir='rtl'] .tracking-tight {
+  letter-spacing: 0 !important;
+}
+
+@layer utilities {
+  .tech-grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(23, 23, 23, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(23, 23, 23, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .tech-grid-dark {
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .text-display-xl {
+    font-size: clamp(2.25rem, 4.5vw, 4rem);
+    line-height: 1.07;
+    letter-spacing: -0.025em;
+    font-weight: 700;
+  }
+
+  .text-display-lg {
+    font-size: clamp(1.875rem, 3.5vw, 3rem);
+    line-height: 1.125;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+  }
+
+  .text-headline-lg {
+    font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+    line-height: 1.18;
+    letter-spacing: -0.015em;
+    font-weight: 600;
+  }
+
+  .text-headline-md {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    letter-spacing: -0.01em;
+    font-weight: 600;
+  }
+
+  .text-headline-sm {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    letter-spacing: -0.005em;
+    font-weight: 600;
+  }
+
+  .text-body-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    font-weight: 400;
+  }
+
+  .text-body-md {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 400;
+  }
+
+  .text-body-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 400;
+  }
+
+  .text-label-lg {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    letter-spacing: 0.015em;
+    font-weight: 600;
+  }
+
+  .text-label-md {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    letter-spacing: 0.03em;
+    font-weight: 600;
+  }
+
+  .text-mono-sm {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    letter-spacing: 0.04em;
+    font-weight: 500;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
